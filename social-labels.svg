@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="80" height="20" viewBox="0 0 80 20">
-<style>text{fill:#1f2328}@media (prefers-color-scheme: dark){text{fill:#f0f6fc}}</style>
-<view id="linkedin-light" viewBox="0 0 80 20"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 20" preserveAspectRatio="xMinYMid meet">
+<style>text,path{fill:#1f2328}@media (prefers-color-scheme: dark){text,path{fill:#f0f6fc}}</style>
+<view id="linkedin-light" viewBox="0 0 64 20"/>
 <text x="3" y="15" fill="#1f2328" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">LinkedIn</text>
-<view id="linkedin-dark" viewBox="0 24 80 20"/>
+<view id="linkedin-dark" viewBox="0 24 64 20"/>
 <text x="3" y="39" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">LinkedIn</text>
-<view id="youtube-light" viewBox="0 48 80 20"/>
+<view id="youtube-light" viewBox="0 48 64 20"/>
 <text x="3" y="63" fill="#1f2328" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">YouTube</text>
-<view id="youtube-dark" viewBox="0 72 80 20"/>
+<view id="youtube-dark" viewBox="0 72 64 20"/>
 <text x="3" y="87" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">YouTube</text>
-<view id="instagram-light" viewBox="0 96 80 20"/>
+<view id="instagram-light" viewBox="0 96 74 20"/>
 <text x="3" y="111" fill="#1f2328" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Instagram</text>
-<view id="instagram-dark" viewBox="0 120 80 20"/>
+<view id="instagram-dark" viewBox="0 120 74 20"/>
 <text x="3" y="135" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Instagram</text>
-<view id="contact-light" viewBox="0 144 80 20"/>
+<view id="contact-light" viewBox="0 144 59 20"/>
 <text x="3" y="159" fill="#1f2328" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Contact</text>
-<view id="contact-dark" viewBox="0 168 80 20"/>
+<view id="contact-dark" viewBox="0 168 59 20"/>
 <text x="3" y="183" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Contact</text>
+<view id="x" viewBox="0 192 20 20"/>
+<g transform="translate(0 192) scale(.8333333)"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933zm-1.29 19.492h2.039L6.488 3.24H4.3l13.31 17.405z"/></g>
 </svg>
