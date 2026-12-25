@@ -1,17 +1,12 @@
-# Yoo, I'm TM 👋
+# Yoo myself TM
 
-ECE undergrad @ VBU, curious by nature and a builder by choice. I turn ideas into apps that make everyday life a little easier.
+ECE Undergrad
 
-**Making the most of the AI era:** learning the fundamentals, thinking for myself, and using AI to build smarter, explore faster, and actually ship things.
+Here are some of my personal fav projects.
 
-Here are a few things I've been building. ↓
+<p><a href="https://www.linkedin.com/in/tashnimmonami/"><img src="https://github.com/user-attachments/assets/9b01fff5-2ecf-4eea-9928-25ef04346147" alt="LinkedIn" height="24" align="absmiddle"/></a> &nbsp;&nbsp; <a href="https://x.com/tashnimmonami"><img src="https://github.com/user-attachments/assets/bd775be0-7e8b-4b07-9312-ad2478365667" alt="X" height="24" align="absmiddle"/></a> &nbsp;&nbsp; <a href="https://www.youtube.com/@tashnimmonami"><img src="https://github.com/user-attachments/assets/90d8cac9-5675-4a5c-a2dd-b8af9e391db5" alt="YouTube" height="24" align="absmiddle"/></a> &nbsp;&nbsp; <a href="https://www.instagram.com/tashnimmonami/"><img src="https://github.com/user-attachments/assets/4baa5fa5-f467-436e-b6e5-84aac3a96f6e" alt="Instagram" height="24" align="absmiddle"/></a></p>
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tashnimmonami/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tashnimmonami/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@tashnimmonami)
-[![X](https://img.shields.io/badge/X-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tashnimmonami)
-
-## Selected works
+## Personal fav projects ♡
 
 <table>
 <tr>
@@ -23,7 +18,7 @@ A free, open-source, offline-first document and image toolkit.
 
 <sub>ANDROID · PRIVACY-FIRST</sub>
 
-![Kotlin](https://img.shields.io/badge/Kotlin-191919?style=flat-square&logo=kotlin&logoColor=white) ![Compose](https://img.shields.io/badge/Compose-191919?style=flat-square&logo=jetpackcompose&logoColor=white)
+`Kotlin` · `Jetpack Compose`
 
 </td>
 <td width="50%" valign="top">
@@ -34,7 +29,7 @@ A local-first workspace for notes, ideas, tasks and everyday productivity.
 
 <sub>WEB · PRODUCTIVITY</sub>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-191919?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-191919?style=flat-square&logo=react&logoColor=white)
+`TypeScript` · `React` · `Vite`
 
 </td>
 </tr>
@@ -47,7 +42,7 @@ Customizable, open-source Android widgets for everyday productivity.
 
 <sub>NATIVE ANDROID · PERSONALIZATION</sub>
 
-![Java](https://img.shields.io/badge/Java-191919?style=flat-square&logo=openjdk&logoColor=white) ![Android](https://img.shields.io/badge/Android-191919?style=flat-square&logo=android&logoColor=white)
+`Java` · `Android SDK`
 
 </td>
 <td width="50%" valign="top">
@@ -58,7 +53,7 @@ An ad-free Islamic app with a Salah tracker, Quran and authentic hadith.
 
 <sub>IN DEVELOPMENT · SOURCE PRIVATE</sub>
 
-![Dart](https://img.shields.io/badge/Dart-191919?style=flat-square&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-191919?style=flat-square&logo=flutter&logoColor=white)
+`Dart` · `Flutter` · `Firebase`
 
 </td>
 </tr>
@@ -66,14 +61,10 @@ An ad-free Islamic app with a Salah tracker, Quran and authentic hadith.
 
 ## Things I build with
 
-<p>
-<img src="https://skillicons.dev/icons?i=ts,react,vite,nodejs,kotlin,java,dart,flutter,firebase,gradle,androidstudio,sqlite&theme=dark&perline=6" alt="TypeScript, React, Vite, Node.js, Kotlin, Java, Dart, Flutter, Firebase, Gradle, Android Studio, SQLite" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> TypeScript &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> React &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> Vite &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> Node.js</p>
 
-<sub>TypeScript · React · Vite · Node.js · Kotlin · Java · Dart · Flutter · Firebase · Gradle · Android Studio · SQLite</sub>
+<p><img src="https://skillicons.dev/icons?i=kotlin&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> Kotlin &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> Java &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=dart&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> Dart &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> Flutter</p>
 
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-191919?style=flat-square&logo=jetpackcompose&logoColor=white) ![Android SDK](https://img.shields.io/badge/Android%20SDK-191919?style=flat-square&logo=android&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-191919?style=flat-square&logo=opencv&logoColor=white)
+<p><img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> Firebase &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=gradle&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> Gradle &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> Android Studio &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" alt="" width="20" height="20" align="absmiddle"/> SQLite</p>
 
----
-
-**CREATE > CONSUME.** &nbsp; <sub>Always learning. Always building.</sub>
+<p><img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" alt="" width="20" height="20" align="absmiddle"/> Jetpack Compose &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/android/3DDC84" alt="" width="20" height="20" align="absmiddle"/> Android SDK &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/opencv/5C3EE8" alt="" width="20" height="20" align="absmiddle"/> OpenCV</p>
