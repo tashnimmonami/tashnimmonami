@@ -4,37 +4,7 @@
 
 ## Personal fav projects ♡
 
-### <a href="https://github.com/tashnimmonami/doc.TM"><img src="https://github.com/tashnimmonami/tashnimmonami/raw/a00d42cae11bb89a1a2440d01c12ec8f39667a99/project-titles.svg#doc" alt="doc.TM ↗" height="26" align="absmiddle"/></a>
-
-A free, open-source, offline-first document and image toolkit.
-
-<sub>ANDROID · PRIVACY-FIRST</sub>
-
-<picture><source srcset="https://skillicons.dev/icons?i=kotlin&amp;theme=dark"/><img src="https://skillicons.dev/icons?i=kotlin&amp;theme=dark" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;Kotlin &nbsp;&nbsp; <picture><source srcset="https://cdn.simpleicons.org/jetpackcompose/4285F4"/><img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;Jetpack&nbsp;Compose
-
-### <a href="https://github.com/tashnimmonami/anice"><img src="https://github.com/tashnimmonami/tashnimmonami/raw/a00d42cae11bb89a1a2440d01c12ec8f39667a99/project-titles.svg#anice" alt="anice ↗" height="26" align="absmiddle"/></a>
-
-A local-first workspace for notes, ideas, tasks and everyday productivity.
-
-<sub>WEB · PRODUCTIVITY</sub>
-
-<picture><source srcset="https://skillicons.dev/icons?i=ts&amp;theme=dark"/><img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;TypeScript &nbsp;&nbsp; <picture><source srcset="https://skillicons.dev/icons?i=react&amp;theme=dark"/><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;React &nbsp;&nbsp; <picture><source srcset="https://skillicons.dev/icons?i=vite&amp;theme=dark"/><img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;Vite
-
-### <a href="https://github.com/tashnimmonami/Uneven-Widgets"><img src="https://github.com/tashnimmonami/tashnimmonami/raw/a00d42cae11bb89a1a2440d01c12ec8f39667a99/project-titles.svg#uneven" alt="Uneven Widgets ↗" height="26" align="absmiddle"/></a>
-
-Customizable, open-source Android widgets for everyday productivity.
-
-<sub>NATIVE ANDROID · PERSONALIZATION</sub>
-
-<picture><source srcset="https://skillicons.dev/icons?i=java&amp;theme=dark"/><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;Java &nbsp;&nbsp; <picture><source srcset="https://cdn.simpleicons.org/android/3DDC84"/><img src="https://cdn.simpleicons.org/android/3DDC84" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;Android&nbsp;SDK
-
-### Awwab
-
-An ad-free Islamic app with a Salah tracker, Quran and authentic hadith.
-
-<sub>IN DEVELOPMENT · SOURCE PRIVATE</sub>
-
-<picture><source srcset="https://skillicons.dev/icons?i=dart&amp;theme=dark"/><img src="https://skillicons.dev/icons?i=dart&amp;theme=dark" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;Dart &nbsp;&nbsp; <picture><source srcset="https://skillicons.dev/icons?i=flutter&amp;theme=dark"/><img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;Flutter &nbsp;&nbsp; <picture><source srcset="https://skillicons.dev/icons?i=firebase&amp;theme=dark"/><img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" alt="" width="16" height="16" align="absmiddle"/></picture>&nbsp;Firebase
+<p><a href="https://github.com/tashnimmonami/doc.TM"><picture><source srcset="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#doc-title"/><img src="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#doc-title" alt="doc.TM ↗" width="49%" height="32" align="top"/></picture></a><a href="https://github.com/tashnimmonami/anice"><picture><source srcset="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#anice-title"/><img src="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#anice-title" alt="anice ↗" width="49%" height="32" align="top"/></picture></a><br/><picture><source srcset="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#doc-body"/><img src="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#doc-body" alt="A free, open-source, offline-first document and image toolkit. ANDROID · PRIVACY-FIRST. Kotlin · Jetpack Compose" width="49%" height="106" align="top"/></picture><picture><source srcset="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#anice-body"/><img src="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#anice-body" alt="A local-first workspace for notes, ideas, tasks and everyday productivity. WEB · PRODUCTIVITY. TypeScript · React · Vite" width="49%" height="106" align="top"/></picture><br/><picture><source srcset="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#separator"/><img src="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#separator" alt="" width="98%" height="8" align="top"/></picture><br/><a href="https://github.com/tashnimmonami/Uneven-Widgets"><picture><source srcset="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#uneven-title"/><img src="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#uneven-title" alt="Uneven Widgets ↗" width="49%" height="32" align="top"/></picture></a><picture><source srcset="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#awwab-title"/><img src="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#awwab-title" alt="Awwab" width="49%" height="32" align="top"/></picture><br/><picture><source srcset="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#uneven-body"/><img src="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#uneven-body" alt="Customizable, open-source Android widgets for everyday productivity. NATIVE ANDROID · PERSONALIZATION. Java · Android SDK" width="49%" height="106" align="top"/></picture><picture><source srcset="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#awwab-body"/><img src="https://github.com/tashnimmonami/tashnimmonami/raw/932855f1fb1f981bc1628da38af651ae634b7572/project-grid.svg#awwab-body" alt="An ad-free Islamic app with a Salah tracker, Quran and authentic hadith. IN DEVELOPMENT · SOURCE PRIVATE. Dart · Flutter · Firebase" width="49%" height="106" align="top"/></picture></p>
 
 ## Things I build with
 
