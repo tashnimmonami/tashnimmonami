@@ -1,79 +1,79 @@
-<p align="center">
-  <img src="hero.svg" width="100%" alt="Tashnim Monami — CREATE > CONSUME. Web, Android and open source."/>
-</p>
+# Yoo, I'm TM 👋
 
-### Making software worth using.
+ECE undergrad @ VBU, curious by nature and a builder by choice. I turn ideas into apps that make everyday life a little easier.
 
-I'm Tashnim Monami, an ECE undergraduate at Vinoba Bhave University (VBU), building privacy-conscious software for everyday life. I enjoy turning ideas into useful products, learning how things work under the hood, and making software feel a little more human.
+**Making the most of the AI era:** learning the fundamentals, thinking for myself, and using AI to build smarter, explore faster, and actually ship things.
 
-[LinkedIn ↗](https://www.linkedin.com/in/tashnimmonami/) · [All projects ↗](https://github.com/tashnimmonami?tab=repositories) · **Open to internship opportunities and collaborations**
+Here are a few things I've been building. ↓
 
-## Selected work
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tashnimmonami/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tashnimmonami/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@tashnimmonami)
+[![X](https://img.shields.io/badge/X-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tashnimmonami)
+
+## Selected works
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<sub>ANDROID / PRIVACY</sub>
-
 ### [doc.TM ↗](https://github.com/tashnimmonami/doc.TM)
 
 A free, open-source, offline-first document and image toolkit.
 
-`Kotlin` · `Android`
+<sub>ANDROID · PRIVACY-FIRST</sub>
+
+![Kotlin](https://img.shields.io/badge/Kotlin-191919?style=flat-square&logo=kotlin&logoColor=white) ![Compose](https://img.shields.io/badge/Compose-191919?style=flat-square&logo=jetpackcompose&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-<sub>PRODUCTIVITY / LOCAL-FIRST</sub>
-
 ### [anice ↗](https://github.com/tashnimmonami/anice)
 
-A workspace for notes, ideas, tasks and everyday productivity.
+A local-first workspace for notes, ideas, tasks and everyday productivity.
 
-`TypeScript` · `Web`
+<sub>WEB · PRODUCTIVITY</sub>
+
+![TypeScript](https://img.shields.io/badge/TypeScript-191919?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-191919?style=flat-square&logo=react&logoColor=white)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<sub>ANDROID / PERSONALIZATION</sub>
-
 ### [Uneven Widgets ↗](https://github.com/tashnimmonami/Uneven-Widgets)
 
-Open-source, customizable Android productivity widgets.
+Customizable, open-source Android widgets for everyday productivity.
 
-`Java` · `Android`
+<sub>NATIVE ANDROID · PERSONALIZATION</sub>
+
+![Java](https://img.shields.io/badge/Java-191919?style=flat-square&logo=openjdk&logoColor=white) ![Android](https://img.shields.io/badge/Android-191919?style=flat-square&logo=android&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-<sub>WEB / COLLABORATION</sub>
+### Awwab
 
-### [SyncSpace ↗](https://github.com/tashnimmonami/SyncSpace)
+An ad-free Islamic app with a Salah tracker, Quran and authentic hadith.
 
-A collaborative workspace for managing projects and tasks with remote teams.
+<sub>IN DEVELOPMENT · SOURCE PRIVATE</sub>
 
-`JavaScript` · `Web`
+![Dart](https://img.shields.io/badge/Dart-191919?style=flat-square&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-191919?style=flat-square&logo=flutter&logoColor=white)
 
 </td>
 </tr>
 </table>
 
-## What I'm working on
+## Things I build with
 
-- Building practical, privacy-focused web and Android applications.
-- Improving my software engineering fundamentals and problem-solving skills.
-- Exploring open source, local-first software and thoughtful product design.
+<p>
+<img src="https://skillicons.dev/icons?i=ts,react,vite,nodejs,kotlin,java,dart,flutter,firebase,gradle,androidstudio,sqlite&theme=dark&perline=6" alt="TypeScript, React, Vite, Node.js, Kotlin, Java, Dart, Flutter, Firebase, Gradle, Android Studio, SQLite" />
+</p>
 
-## Toolbox
+<sub>TypeScript · React · Vite · Node.js · Kotlin · Java · Dart · Flutter · Firebase · Gradle · Android Studio · SQLite</sub>
 
-`JavaScript` · `TypeScript` · `Kotlin` · `Java` · `C++`
-
-`HTML/CSS` · `Git` · `GitHub` · `Linux`
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-191919?style=flat-square&logo=jetpackcompose&logoColor=white) ![Android SDK](https://img.shields.io/badge/Android%20SDK-191919?style=flat-square&logo=android&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-191919?style=flat-square&logo=opencv&logoColor=white)
 
 ---
 
-<p align="center"><strong>Less noise. More building.</strong></p>
-<p align="center"><sub>CREATE &gt; CONSUME · TM</sub></p>
+**CREATE > CONSUME.** &nbsp; <sub>Always learning. Always building.</sub>
