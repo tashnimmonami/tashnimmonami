@@ -12,8 +12,8 @@
 <text x="3" y="111" fill="#1f2328" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Instagram</text>
 <view id="instagram-dark" viewBox="0 120 80 20"/>
 <text x="3" y="135" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Instagram</text>
-<view id="contact-light" viewBox="0 144 59 20"/>
+<view id="contact-light" viewBox="0 144 80 20"/>
 <text x="3" y="159" fill="#1f2328" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Contact</text>
-<view id="contact-dark" viewBox="0 168 59 20"/>
+<view id="contact-dark" viewBox="0 168 80 20"/>
 <text x="3" y="183" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Contact</text>
 </svg>
