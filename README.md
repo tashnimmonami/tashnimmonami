@@ -8,7 +8,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### [doc.TM ↗](https://github.com/tashnimmonami/doc.TM)
+### <a href="https://github.com/tashnimmonami/doc.TM"><img src="https://github.com/tashnimmonami/tashnimmonami/raw/a00d42cae11bb89a1a2440d01c12ec8f39667a99/project-titles.svg#doc" alt="doc.TM ↗" height="26" align="absmiddle"/></a>
 
 A free, open-source, offline-first document and image toolkit.
 
@@ -19,7 +19,7 @@ A free, open-source, offline-first document and image toolkit.
 </td>
 <td width="50%" valign="top">
 
-### [anice ↗](https://github.com/tashnimmonami/anice)
+### <a href="https://github.com/tashnimmonami/anice"><img src="https://github.com/tashnimmonami/tashnimmonami/raw/a00d42cae11bb89a1a2440d01c12ec8f39667a99/project-titles.svg#anice" alt="anice ↗" height="26" align="absmiddle"/></a>
 
 A local-first workspace for notes, ideas, tasks and everyday productivity.
 
@@ -32,7 +32,7 @@ A local-first workspace for notes, ideas, tasks and everyday productivity.
 <tr>
 <td width="50%" valign="top">
 
-### [Uneven Widgets ↗](https://github.com/tashnimmonami/Uneven-Widgets)
+### <a href="https://github.com/tashnimmonami/Uneven-Widgets"><img src="https://github.com/tashnimmonami/tashnimmonami/raw/a00d42cae11bb89a1a2440d01c12ec8f39667a99/project-titles.svg#uneven" alt="Uneven Widgets ↗" height="26" align="absmiddle"/></a>
 
 Customizable, open-source Android widgets for everyday productivity.
 
