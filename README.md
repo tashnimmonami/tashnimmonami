@@ -4,7 +4,7 @@ ECE Undergrad
 
 Here are some of my personal fav projects.
 
-<p><a href="https://www.linkedin.com/in/tashnimmonami/"><img src="https://github.com/user-attachments/assets/9b01fff5-2ecf-4eea-9928-25ef04346147" alt="LinkedIn" height="24" align="absmiddle"/></a> &nbsp;&nbsp; <a href="https://x.com/tashnimmonami"><img src="https://github.com/user-attachments/assets/bd775be0-7e8b-4b07-9312-ad2478365667" alt="X" height="24" align="absmiddle"/></a> &nbsp;&nbsp; <a href="https://www.youtube.com/@tashnimmonami"><img src="https://github.com/user-attachments/assets/90d8cac9-5675-4a5c-a2dd-b8af9e391db5" alt="YouTube" height="24" align="absmiddle"/></a> &nbsp;&nbsp; <a href="https://www.instagram.com/tashnimmonami/"><img src="https://github.com/user-attachments/assets/4baa5fa5-f467-436e-b6e5-84aac3a96f6e" alt="Instagram" height="24" align="absmiddle"/></a></p>
+<p><a href="https://www.linkedin.com/in/tashnimmonami/"><img src="https://github.com/user-attachments/assets/69ae3e86-455a-481c-8195-ec74d6ce5811" alt="LinkedIn" height="20" align="absmiddle"/></a>&nbsp;<strong>LinkedIn</strong> &nbsp;&nbsp;&nbsp; <a href="https://x.com/tashnimmonami"><img src="https://cdn.simpleicons.org/x/808080" alt="X" height="20" align="absmiddle"/></a> &nbsp;&nbsp;&nbsp; <a href="https://www.youtube.com/@tashnimmonami"><img src="https://github.com/user-attachments/assets/b542a050-dbe6-4a0e-86ed-f3c7f4670c4c" alt="YouTube" height="20" align="absmiddle"/></a>&nbsp;<strong>YouTube</strong> &nbsp;&nbsp;&nbsp; <a href="https://www.instagram.com/tashnimmonami/"><img src="https://github.com/user-attachments/assets/9c2b081c-4a8c-486a-8869-0de3add9e771" alt="Instagram" height="20" align="absmiddle"/></a>&nbsp;<strong>Instagram</strong></p>
 
 ## Personal fav projects ♡
 
